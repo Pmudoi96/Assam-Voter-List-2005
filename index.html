@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voter List 2005 – Polling Stations</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f0f8ff; }
+    h1 { color: #2c3e50; }
+    .filter-bar { margin-bottom: 20px; }
+    select, input[type="text"] { padding: 8px; margin-right: 10px; }
+    .district, .subdivision { margin-top: 10px; }
+    .center { margin-left: 40px; }
+    .center a { text-decoration: none; color: #0077cc; }
+    .center a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1>🗳️ Voter List 2005 – Polling Stations in Assam</h1>
+
+  <div class="filter-bar">
+    <input type="text" id="searchInput" placeholder="Search polling centers..." oninput="filterCenters()" />
+    <select id="districtSelect" onchange="filterCenters()">
+      <option value="">All Districts</option>
+      <option value="Karimganj">Karimganj</option>
+      <!-- Add more districts here -->
+    </select>
+    <select id="subdivisionSelect" onchange="filterCenters()">
+      <option value="">All Subdivisions</option>
+      <option value="Ratabari">Ratabari</option>
+      <!-- Add more subdivisions here -->
+    </select>
+  </div>
+
+  <div id="centerList">
+    <div class="district" data-district="Karimganj">
+      <h2>Karimganj</h2>
+      <div class="subdivision" data-subdivision="Ratabari">
+        <h3>Ratabari</h3>
+        <div class="center"><a href="https://drive.google.com/file/d/1QsDUsengmRi37CmX6njj13HolcTCRGzX/view" target="_blank">TOLAKONA M.E. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1t6w-xaVoE-qa756Kp32I1q7nQUyoNrsu/view" target="_blank">RANGPUR VENTURE LP SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/12c_3gfw9uJEwc0Y6iTEE92GTM3uKifLU/view" target="_blank">144 NO. DEBODWAR L.P. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1TDbgNO8sWpbTcWTIdQtrTwaMBriGq-u1/view" target="_blank">442 NO. CHARARPAR L.P. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1ND6Eaknja_og7q3P1kPVO8tnfwwhRFEX/view" target="_blank">SWAMI VIVEKANANDA H.E. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1Vq5AgiJ1Fm3kLk3OWmJBRkdDMiMuoxkt/view" target="_blank">315 NO. DARGARKONA L.P. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1t5OWnzqDuJrsxXL-FgQMw0NQ95iYDiHo/view" target="_blank">312 NO. DANIRBOND L.P. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1RWauMZa6ZaOt6LEUD5TDzqtmF52xQUXz/view" target="_blank">148 NO. CHOTOKONA L.P. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1JCCCQM6c-q-iTDat53TapxsGuNCUE_pJ/view" target="_blank">489 NO. RAMKRISHNA L.P. SCHOOL</a></div>
+        <div class="center"><a href="https://drive.google.com/file/d/1SfCbmrQY2oVzulmY-O0-My64OtH77dJX/view" target="_blank">BHAIRAB NAGAR M.V. SCHOOL</a></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function filterCenters() {
+      const searchText = document.getElementById("searchInput").value.toLowerCase();
+      const selectedDistrict = document.getElementById("districtSelect
